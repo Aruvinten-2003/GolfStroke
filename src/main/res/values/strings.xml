@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">GolfStroke</string>
+    <string name="imgDescription">Golf Swing Image</string>
+    <string name="btnFrame">ROTATE YOUR SWING</string>
+    <string name="btnTween">Swing Angle Rotation</string>
+    <string name="btnBack">Back</string>
+</resources>
